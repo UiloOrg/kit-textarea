@@ -1,0 +1,92 @@
+<script setup lang="ts">
+import { computed } from 'vue';
+
+import type { Emits, Props } from './textarea.types';
+
+const props = withDefaults(defineProps<Props>(), {
+  modelValue: '',
+  rows: 4,
+  placeholder: '',
+  disabled: false,
+  readonly: false,
+  invalid: false,
+  resize: 'vertical',
+});
+
+const emit = defineEmits<Emits>();
+
+const model = computed({
+  get: () => props.modelValue ?? '',
+  set: (value: string) => emit('update:modelValue', value),
+});
+
+const length = computed(() => model.value.length);
+</script>
+
+<template>
+  <div class="u-textarea" :class="{ 'is-disabled': disabled, 'is-invalid': invalid }">
+    <textarea
+      :id="id"
+      v-model="model"
+      class="u-textarea__control"
+      :rows="rows"
+      :name="name"
+      :placeholder="placeholder"
+      :disabled="disabled"
+      :readonly="readonly"
+      :maxlength="maxlength"
+      :aria-invalid="invalid || undefined"
+      :style="{ resize }"
+      @input="emit('input', ($event.target as HTMLTextAreaElement).value)"
+      @change="emit('change', ($event.target as HTMLTextAreaElement).value)"
+    />
+    <span v-if="maxlength" class="u-textarea__count">{{ length }} / {{ maxlength }}</span>
+  </div>
+</template>
+
+<style scoped>
+.u-textarea {
+  position: relative;
+  display: block;
+  width: 100%;
+}
+
+.u-textarea__control {
+  display: block;
+  width: 100%;
+  min-height: calc(var(--uilo-control-height-md) * 2);
+  padding: var(--uilo-space-2) var(--uilo-space-3);
+  border: 1px solid var(--uilo-color-border-input);
+  border-radius: var(--uilo-radius-md);
+  background: var(--uilo-color-bg-surface);
+  color: var(--uilo-color-text-primary);
+  font-family: var(--uilo-font-sans);
+  font-size: var(--uilo-font-size-13);
+  line-height: var(--uilo-line-height-body);
+  transition: border-color var(--uilo-duration-fast) var(--uilo-ease-out);
+}
+
+.u-textarea__control:focus {
+  border-color: var(--uilo-color-action-primary);
+  outline: var(--uilo-focus-ring-width) solid var(--uilo-color-focus-ring);
+  outline-offset: 1px;
+}
+
+.u-textarea.is-invalid .u-textarea__control {
+  border-color: var(--uilo-color-state-danger);
+}
+
+.u-textarea.is-disabled .u-textarea__control {
+  background: var(--uilo-color-bg-subtle);
+  color: var(--uilo-color-text-muted);
+  cursor: not-allowed;
+}
+
+.u-textarea__count {
+  display: block;
+  margin-top: var(--uilo-space-1);
+  color: var(--uilo-color-text-muted);
+  font-size: var(--uilo-font-size-12);
+  text-align: right;
+}
+</style>

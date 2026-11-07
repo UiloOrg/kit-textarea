@@ -1,0 +1,18 @@
+{
+  "meta.title": "Textarea",
+  "meta.description": "Multi-line text input with character count, resize direction and invalid state.",
+  "props.modelValue": "Bound value.",
+  "props.rows": "Initial row count.",
+  "props.placeholder": "Placeholder text.",
+  "props.disabled": "Whether interaction is disabled.",
+  "props.readonly": "Read-only.",
+  "props.invalid": "Invalid state.",
+  "props.resize": "Resize direction.",
+  "props.maxlength": "Maximum character count with a live counter.",
+  "props.id": "Native id.",
+  "props.name": "Native name.",
+  "events.update:modelValue": "Emitted when the content changes.",
+  "events.input": "Native input event.",
+  "events.change": "Emitted when the value is committed.",
+  "examples.BasicDemo": "Basic usage"
+}
