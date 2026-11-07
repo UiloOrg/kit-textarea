@@ -6,7 +6,6 @@
 
 - 分类：表单
 - 起始版本：0.1.0
-- 文档：[textarea](../../../docs/components/textarea.md)
 
 ## 安装
 
@@ -55,26 +54,26 @@ const notes = ref('首个版本，支持 Windows 与 macOS。');
 
 ### 属性
 
-| 属性           | 类型      | 默认值     | 说明                   |
-| -------------- | --------- | ---------- | ---------------------- |
-| `modelValue?`  | `string`  | `''`       | 双向绑定值。           |
-| `rows?`        | `number`  | `4`        | 初始行数。             |
-| `placeholder?` | `string`  | `—`        | 占位文本。             |
-| `disabled?`    | `boolean` | `false`    | 是否禁用。             |
-| `readonly?`    | `boolean` | `false`    | 是否只读。             |
-| `invalid?`     | `boolean` | `false`    | 错误态。               |
-| `resize?`      | `'none'   | 'vertical' | 'horizontal'           | 'both'` | `'vertical'` | 缩放方向。 |
-| `maxlength?`   | `number`  | `—`        | 最大字符数并显示计数。 |
-| `id?`          | `string`  | `—`        | 原生 id。              |
-| `name?`        | `string`  | `—`        | 原生 name。            |
+| 属性 | 类型 | 默认值 | 说明 |
+| --- | --- | --- | --- |
+| `modelValue?` | `string` | `''` | 双向绑定值。 |
+| `rows?` | `number` | `4` | 初始行数。 |
+| `placeholder?` | `string` | `—` | 占位文本。 |
+| `disabled?` | `boolean` | `false` | 是否禁用。 |
+| `readonly?` | `boolean` | `false` | 是否只读。 |
+| `invalid?` | `boolean` | `false` | 错误态。 |
+| `resize?` | `'none' | 'vertical' | 'horizontal' | 'both'` | `'vertical'` | 缩放方向。 |
+| `maxlength?` | `number` | `—` | 最大字符数并显示计数。 |
+| `id?` | `string` | `—` | 原生 id。 |
+| `name?` | `string` | `—` | 原生 name。 |
 
 ### 事件
 
-| 事件                | 参数              | 说明           |
-| ------------------- | ----------------- | -------------- |
-| `update:modelValue` | `[value: string]` | 内容变化。     |
-| `input`             | `[value: string]` | 原生输入事件。 |
-| `change`            | `[value: string]` | 值提交变化。   |
+| 事件 | 参数 | 说明 |
+| --- | --- | --- |
+| `update:modelValue` | `[value: string]` | 内容变化。 |
+| `input` | `[value: string]` | 原生输入事件。 |
+| `change` | `[value: string]` | 值提交变化。 |
 
 ## 示例
 
