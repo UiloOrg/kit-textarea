@@ -54,26 +54,26 @@ const notes = ref('First release with Windows and macOS support.');
 
 ### Props
 
-| Prop | Type | Default | Description |
-| --- | --- | --- | --- |
-| `modelValue?` | `string` | `''` | Bound value. |
-| `rows?` | `number` | `4` | Initial row count. |
-| `placeholder?` | `string` | `—` | Placeholder text. |
-| `disabled?` | `boolean` | `false` | Whether interaction is disabled. |
-| `readonly?` | `boolean` | `false` | Read-only. |
-| `invalid?` | `boolean` | `false` | Invalid state. |
-| `resize?` | `'none' | 'vertical' | 'horizontal' | 'both'` | `'vertical'` | Resize direction. |
-| `maxlength?` | `number` | `—` | Maximum character count with a live counter. |
-| `id?` | `string` | `—` | Native id. |
-| `name?` | `string` | `—` | Native name. |
+| Prop           | Type      | Default    | Description                                  |
+| -------------- | --------- | ---------- | -------------------------------------------- |
+| `modelValue?`  | `string`  | `''`       | Bound value.                                 |
+| `rows?`        | `number`  | `4`        | Initial row count.                           |
+| `placeholder?` | `string`  | `—`        | Placeholder text.                            |
+| `disabled?`    | `boolean` | `false`    | Whether interaction is disabled.             |
+| `readonly?`    | `boolean` | `false`    | Read-only.                                   |
+| `invalid?`     | `boolean` | `false`    | Invalid state.                               |
+| `resize?`      | `'none'   | 'vertical' | 'horizontal'                                 | 'both'` | `'vertical'` | Resize direction. |
+| `maxlength?`   | `number`  | `—`        | Maximum character count with a live counter. |
+| `id?`          | `string`  | `—`        | Native id.                                   |
+| `name?`        | `string`  | `—`        | Native name.                                 |
 
 ### Events
 
-| Event | Payload | Description |
-| --- | --- | --- |
-| `update:modelValue` | `[value: string]` | Emitted when the content changes. |
-| `input` | `[value: string]` | Native input event. |
-| `change` | `[value: string]` | Emitted when the value is committed. |
+| Event               | Payload           | Description                          |
+| ------------------- | ----------------- | ------------------------------------ |
+| `update:modelValue` | `[value: string]` | Emitted when the content changes.    |
+| `input`             | `[value: string]` | Native input event.                  |
+| `change`            | `[value: string]` | Emitted when the value is committed. |
 
 ## Examples
 
