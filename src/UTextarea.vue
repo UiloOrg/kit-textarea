@@ -35,7 +35,7 @@ const length = computed(() => model.value.length);
       :disabled="disabled"
       :readonly="readonly"
       :maxlength="maxlength"
-      :aria-invalid="invalid || undefined"
+      v-bind="invalid ? { 'aria-invalid': 'true' } : {}"
       :style="{ resize }"
       @input="emit('input', ($event.target as HTMLTextAreaElement).value)"
       @change="emit('change', ($event.target as HTMLTextAreaElement).value)"
