@@ -2,7 +2,7 @@
 import { UFormField } from '@uilo/kit-form-field';
 import { ref } from 'vue';
 
-import { UTextarea } from '../src';
+import { UTextarea } from '@uilo/kit-textarea';
 
 const notes = ref('First release with Windows and macOS support.');
 </script>
