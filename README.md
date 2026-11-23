@@ -78,3 +78,4 @@ const notes = ref('首个版本，支持 Windows 与 macOS。');
 ## 示例
 
 - `BasicDemo.vue`：基础用法
+- `FeaturesDemo.vue`：FeaturesDemo

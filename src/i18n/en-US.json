@@ -14,5 +14,6 @@
   "events.update:modelValue": "Emitted when the content changes.",
   "events.input": "Native input event.",
   "events.change": "Emitted when the value is committed.",
-  "examples.BasicDemo": "Basic usage"
+  "examples.BasicDemo": "Basic usage",
+  "examples.FeaturesDemo": "Readonly and fixed size"
 }

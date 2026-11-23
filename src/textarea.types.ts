@@ -49,3 +49,12 @@ export interface Emits {
   /** 值提交变化。 */
   change: [value: string];
 }
+
+/** 多行输入插槽。 */
+export interface Slots {
+  /**
+   * 右下角内容，位于字数统计之后。
+   * @en Content at the bottom right, after the character count.
+   */
+  suffix: () => unknown;
+}

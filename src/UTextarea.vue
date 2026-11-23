@@ -1,7 +1,7 @@
 <script setup lang="ts">
-import { computed } from 'vue';
+import { computed, useSlots } from 'vue';
 
-import type { Emits, Props } from './textarea.types';
+import type { Emits, Props, Slots } from './textarea.types';
 
 const props = withDefaults(defineProps<Props>(), {
   modelValue: '',
@@ -14,6 +14,8 @@ const props = withDefaults(defineProps<Props>(), {
 });
 
 const emit = defineEmits<Emits>();
+defineSlots<Slots>();
+const slots = useSlots();
 
 const model = computed({
   get: () => props.modelValue ?? '',
@@ -40,7 +42,10 @@ const length = computed(() => model.value.length);
       @input="emit('input', ($event.target as HTMLTextAreaElement).value)"
       @change="emit('change', ($event.target as HTMLTextAreaElement).value)"
     />
-    <span v-if="maxlength" class="u-textarea__count">{{ length }} / {{ maxlength }}</span>
+    <div v-if="maxlength || slots.suffix" class="u-textarea__footer">
+      <span v-if="maxlength" class="u-textarea__count">{{ length }} / {{ maxlength }}</span>
+      <span v-if="slots.suffix" class="u-textarea__suffix"><slot name="suffix" /></span>
+    </div>
   </div>
 </template>
 
@@ -82,11 +87,24 @@ const length = computed(() => model.value.length);
   cursor: not-allowed;
 }
 
-.u-textarea__count {
-  display: block;
+.u-textarea__footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--uilo-space-2);
   margin-top: var(--uilo-space-1);
+}
+
+.u-textarea__count {
   color: var(--uilo-color-text-muted);
   font-size: var(--uilo-font-size-12);
-  text-align: right;
+}
+
+.u-textarea__suffix {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  color: var(--uilo-color-text-muted);
+  font-size: var(--uilo-font-size-12);
 }
 </style>

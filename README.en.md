@@ -78,3 +78,4 @@ const notes = ref('First release with Windows and macOS support.');
 ## Examples
 
 - `BasicDemo.en-US.vue`: Basic usage
+- `FeaturesDemo.en-US.vue`: Readonly and resize
