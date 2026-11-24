@@ -1,22 +1,19 @@
 # UTextarea 多行输入
 
-> 自动生成，请修改 `src/*.types.ts` 的 TSDoc 或 `src/meta.ts` 后运行 `pnpm docs:gen`。
+简体中文 | [English](https://github.com/UiloOrg/kit-textarea/blob/main/README.en.md)
+
+> 自动生成，请修改 `src/*.types.ts`（或组件 `<script>` 块）的 TSDoc 或 `src/meta.ts` 后运行 `pnpm docs:gen`。
 
 多行文本输入，支持字数统计、缩放方向与无效态。
 
 - 分类：表单
 - 起始版本：0.1.0
+- 仓库：[UiloOrg/kit-textarea](https://github.com/UiloOrg/kit-textarea)
 
 ## 安装
 
 ```bash
 pnpm add @uilo/kit-textarea
-```
-
-按需引入样式：
-
-```ts
-import '@uilo/kit-textarea/style.css';
 ```
 
 ## 使用
@@ -33,11 +30,20 @@ const notes = ref('首个版本，支持 Windows 与 macOS。');
 
 <template>
   <div class="demo">
-    <UFormField label="更新说明" hint="最多 200 字" html-for="notes">
-      <UTextarea id="notes" v-model="notes" :maxlength="200" :rows="5" />
-    </UFormField>
-    <UTextarea model-value="禁用状态" disabled :rows="3" />
-    <UTextarea model-value="错误状态" invalid :rows="3" />
+    <section class="demo-item">
+      <h3 class="demo-item__title">基础文本域</h3>
+      <UFormField label="更新说明" hint="最多 200 字" html-for="notes">
+        <UTextarea id="notes" v-model="notes" :maxlength="200" :rows="5" />
+      </UFormField>
+    </section>
+    <section class="demo-item">
+      <h3 class="demo-item__title">禁用状态</h3>
+      <UTextarea model-value="禁用状态" disabled :rows="3" />
+    </section>
+    <section class="demo-item">
+      <h3 class="demo-item__title">错误状态</h3>
+      <UTextarea model-value="错误状态" invalid :rows="3" />
+    </section>
   </div>
 </template>
 
@@ -47,25 +53,45 @@ const notes = ref('首个版本，支持 Windows 与 macOS。');
   gap: var(--uilo-space-3);
   max-width: 420px;
 }
+
+.demo-item {
+  display: grid;
+  justify-items: start;
+  flex: 1 1 100%;
+  gap: var(--uilo-space-2);
+  min-width: 0;
+}
+
+.demo-item__title {
+  margin: 0;
+  color: var(--uilo-color-text-secondary);
+  font-size: var(--uilo-font-size-13);
+  font-weight: var(--uilo-font-weight-medium);
+}
 </style>
 ```
+
+## 示例
+
+- `BasicDemo.vue`：基础用法
+- `FeaturesDemo.vue`：只读与固定尺寸
 
 ## API
 
 ### 属性
 
-| 属性           | 类型      | 默认值     | 说明                   |
-| -------------- | --------- | ---------- | ---------------------- |
-| `modelValue?`  | `string`  | `''`       | 双向绑定值。           |
-| `rows?`        | `number`  | `4`        | 初始行数。             |
-| `placeholder?` | `string`  | `—`        | 占位文本。             |
-| `disabled?`    | `boolean` | `false`    | 是否禁用。             |
-| `readonly?`    | `boolean` | `false`    | 是否只读。             |
-| `invalid?`     | `boolean` | `false`    | 错误态。               |
-| `resize?`      | `'none'   | 'vertical' | 'horizontal'           | 'both'` | `'vertical'` | 缩放方向。 |
-| `maxlength?`   | `number`  | `—`        | 最大字符数并显示计数。 |
-| `id?`          | `string`  | `—`        | 原生 id。              |
-| `name?`        | `string`  | `—`        | 原生 name。            |
+| 属性           | 类型                                             | 默认值       | 说明                   |
+| -------------- | ------------------------------------------------ | ------------ | ---------------------- |
+| `modelValue?`  | `string`                                         | `''`         | 双向绑定值。           |
+| `rows?`        | `number`                                         | `4`          | 初始行数。             |
+| `placeholder?` | `string`                                         | `—`          | 占位文本。             |
+| `disabled?`    | `boolean`                                        | `false`      | 是否禁用。             |
+| `readonly?`    | `boolean`                                        | `false`      | 是否只读。             |
+| `invalid?`     | `boolean`                                        | `false`      | 错误态。               |
+| `resize?`      | `'none' \| 'vertical' \| 'horizontal' \| 'both'` | `'vertical'` | 缩放方向。             |
+| `maxlength?`   | `number`                                         | `—`          | 最大字符数并显示计数。 |
+| `id?`          | `string`                                         | `—`          | 原生 id。              |
+| `name?`        | `string`                                         | `—`          | 原生 name。            |
 
 ### 事件
 
@@ -75,7 +101,8 @@ const notes = ref('首个版本，支持 Windows 与 macOS。');
 | `input`             | `[value: string]` | 原生输入事件。 |
 | `change`            | `[value: string]` | 值提交变化。   |
 
-## 示例
+### 插槽
 
-- `BasicDemo.vue`：基础用法
-- `FeaturesDemo.vue`：FeaturesDemo
+| 插槽     | 参数 | 说明                           |
+| -------- | ---- | ------------------------------ |
+| `suffix` | —    | 右下角内容，位于字数统计之后。 |
