@@ -1,3 +1,5 @@
 {
+  "meta.title": "多行输入",
+  "meta.description": "多行文本输入，支持字数统计、缩放方向与无效态。",
   "examples.FeaturesDemo": "只读与固定尺寸"
 }
