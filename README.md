@@ -9,6 +9,7 @@ Multi-line text input with character count, resize direction and invalid state.
 - Category：Form
 - Since：0.1.0
 - Repository：[UiloOrg/kit-textarea](https://github.com/UiloOrg/kit-textarea)
+- Documentation：[uilo.dev/components/textarea](https://uilo.dev/components/textarea)
 
 ## Install
 
@@ -17,6 +18,14 @@ pnpm add @uilo/kit-textarea
 ```
 
 ## Usage
+
+```ts
+import { UTextarea } from '@uilo/kit-textarea';
+```
+
+## Examples
+
+### Basic usage
 
 ```vue
 <script setup lang="ts">
@@ -71,10 +80,23 @@ const notes = ref('First release with Windows and macOS support.');
 </style>
 ```
 
-## Examples
+### Readonly and fixed size
 
-- `BasicDemo.en-US.vue`: Basic usage
-- `FeaturesDemo.en-US.vue`: Readonly and fixed size
+```vue
+<script setup lang="ts">
+import { ref } from 'vue';
+
+import { UTextarea } from '@uilo/kit-textarea';
+
+const notes = ref('Read-only content');
+</script>
+
+<template>
+  <div class="textarea-features">
+    <UTextarea v-model="notes" name="notes" readonly resize="none" :rows="3" />
+  </div>
+</template>
+```
 
 ## API
 

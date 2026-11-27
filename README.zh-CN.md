@@ -9,6 +9,7 @@
 - 分类：表单
 - 起始版本：0.1.0
 - 仓库：[UiloOrg/kit-textarea](https://github.com/UiloOrg/kit-textarea)
+- 文档：[uilo.dev/zh-CN/components/textarea](https://uilo.dev/zh-CN/components/textarea)
 
 ## 安装
 
@@ -17,6 +18,14 @@ pnpm add @uilo/kit-textarea
 ```
 
 ## 使用
+
+```ts
+import { UTextarea } from '@uilo/kit-textarea';
+```
+
+## 示例
+
+### 基础用法
 
 ```vue
 <script setup lang="ts">
@@ -71,10 +80,23 @@ const notes = ref('首个版本，支持 Windows 与 macOS。');
 </style>
 ```
 
-## 示例
+### 只读与固定尺寸
 
-- `BasicDemo.vue`：基础用法
-- `FeaturesDemo.vue`：只读与固定尺寸
+```vue
+<script setup lang="ts">
+import { ref } from 'vue';
+
+import { UTextarea } from '@uilo/kit-textarea';
+
+const notes = ref('只读内容');
+</script>
+
+<template>
+  <div class="textarea-features">
+    <UTextarea v-model="notes" name="notes" readonly resize="none" :rows="3" />
+  </div>
+</template>
+```
 
 ## API
 
