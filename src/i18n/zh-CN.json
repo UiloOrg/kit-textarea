@@ -1,5 +1,8 @@
 {
   "meta.title": "多行输入",
-  "meta.description": "多行文本输入，支持字数统计、缩放方向与无效态。",
-  "examples.FeaturesDemo": "只读与固定尺寸"
+  "meta.description": "多行文本输入，支持自动高度、字数统计、尺寸、原生属性与可访问性关联。",
+  "examples.BasicDemo": "基础用法",
+  "examples.FeaturesDemo": "只读、尺寸与底部插槽",
+  "examples.AutosizeDemo": "自动高度",
+  "examples.AccessibilityDemo": "原生属性与可访问性"
 }
