@@ -1,3 +1,5 @@
+import './components-default';
+
 export { default as UTextarea } from './UTextarea.vue';
 export type {
   Props as TextareaProps,

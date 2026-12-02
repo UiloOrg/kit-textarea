@@ -223,7 +223,7 @@ const feedback = ref('');
 | ------------------ | ------------------------------------------------------------------------------------- | ------------ | ------------------------------------------- |
 | `modelValue?`      | `string`                                                                              | `''`         | 双向绑定值。                                |
 | `rows?`            | `number`                                                                              | `4`          | 初始行数。                                  |
-| `placeholder?`     | `string`                                                                              | `—`          | 占位文本。                                  |
+| `placeholder?`     | `string`                                                                              | `''`         | 占位文本。                                  |
 | `disabled?`        | `boolean`                                                                             | `false`      | 是否禁用。                                  |
 | `readonly?`        | `boolean`                                                                             | `false`      | 是否只读。                                  |
 | `invalid?`         | `boolean`                                                                             | `false`      | 错误态。                                    |
@@ -235,14 +235,14 @@ const feedback = ref('');
 | `minlength?`       | `number`                                                                              | `—`          | 最小字符数。                                |
 | `required?`        | `boolean`                                                                             | `false`      | 是否必填。                                  |
 | `id?`              | `string`                                                                              | `—`          | 原生 id。                                   |
-| `name?`            | `string`                                                                              | `—`          | 原生 name。                                 |
-| `autocomplete?`    | `string`                                                                              | `—`          | 原生 autocomplete。                         |
+| `name?`            | `string`                                                                              | `''`         | 原生 name。                                 |
+| `autocomplete?`    | `string`                                                                              | `''`         | 原生 autocomplete。                         |
 | `spellcheck?`      | `boolean`                                                                             | `—`          | 原生 spellcheck。                           |
 | `wrap?`            | `'hard' \| 'soft'`                                                                    | `—`          | 原生 wrap。                                 |
 | `inputmode?`       | `'none' \| 'text' \| 'tel' \| 'url' \| 'email' \| 'numeric' \| 'decimal' \| 'search'` | `—`          | 原生 inputmode。                            |
-| `ariaLabel?`       | `string`                                                                              | `—`          | 无可见标签时的可访问名称。                  |
-| `ariaLabelledby?`  | `string`                                                                              | `—`          | 关联可见标签的 id。                         |
-| `ariaDescribedby?` | `string`                                                                              | `—`          | 关联提示或错误文本的 id。                   |
+| `ariaLabel?`       | `string`                                                                              | `''`         | 无可见标签时的可访问名称。                  |
+| `ariaLabelledby?`  | `string`                                                                              | `''`         | 关联可见标签的 id。                         |
+| `ariaDescribedby?` | `string`                                                                              | `''`         | 关联提示或错误文本的 id。                   |
 
 ### 事件
 

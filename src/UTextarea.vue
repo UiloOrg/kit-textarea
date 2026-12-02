@@ -166,11 +166,12 @@ export interface Expose {
 </script>
 
 <script setup lang="ts">
+import { useComponentProps, useComponentSize } from '@uilo/kit-config';
 import { computed, nextTick, onMounted, ref, useAttrs, useSlots, watch } from 'vue';
 
 import type { HTMLAttributes } from 'vue';
 
-const props = withDefaults(defineProps<Props>(), {
+const rawProps = withDefaults(defineProps<Props>(), {
   modelValue: '',
   rows: 4,
   placeholder: '',
@@ -194,8 +195,11 @@ const props = withDefaults(defineProps<Props>(), {
   ariaLabelledby: '',
   ariaDescribedby: '',
 });
-
 const emit = defineEmits<Emits>();
+
+const props = useComponentProps('UTextarea', rawProps);
+const resolvedSize = useComponentSize(props, ['sm', 'md', 'lg'], 'UTextarea');
+
 defineOptions({ inheritAttrs: false });
 defineSlots<Slots>();
 
@@ -269,7 +273,7 @@ defineExpose({ root, textarea, focus, blur, select });
     ref="root"
     class="u-textarea"
     :class="[
-      `u-textarea--${size}`,
+      `u-textarea--${resolvedSize}`,
       {
         'is-disabled': disabled,
         'is-readonly': readonly,

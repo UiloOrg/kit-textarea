@@ -225,7 +225,7 @@ const feedback = ref('');
 | ------------------ | ------------------------------------------------------------------------------------- | ------------ | --------------------------------------------------------------- |
 | `modelValue?`      | `string`                                                                              | `''`         | Bound value.                                                    |
 | `rows?`            | `number`                                                                              | `4`          | Initial row count.                                              |
-| `placeholder?`     | `string`                                                                              | `—`          | Placeholder text.                                               |
+| `placeholder?`     | `string`                                                                              | `''`         | Placeholder text.                                               |
 | `disabled?`        | `boolean`                                                                             | `false`      | Whether interaction is disabled.                                |
 | `readonly?`        | `boolean`                                                                             | `false`      | Read-only.                                                      |
 | `invalid?`         | `boolean`                                                                             | `false`      | Invalid state.                                                  |
@@ -237,14 +237,14 @@ const feedback = ref('');
 | `minlength?`       | `number`                                                                              | `—`          | Minimum character count.                                        |
 | `required?`        | `boolean`                                                                             | `false`      | Whether required.                                               |
 | `id?`              | `string`                                                                              | `—`          | Native id.                                                      |
-| `name?`            | `string`                                                                              | `—`          | Native name.                                                    |
-| `autocomplete?`    | `string`                                                                              | `—`          | Native autocomplete.                                            |
+| `name?`            | `string`                                                                              | `''`         | Native name.                                                    |
+| `autocomplete?`    | `string`                                                                              | `''`         | Native autocomplete.                                            |
 | `spellcheck?`      | `boolean`                                                                             | `—`          | Native spellcheck.                                              |
 | `wrap?`            | `'hard' \| 'soft'`                                                                    | `—`          | Native wrap.                                                    |
 | `inputmode?`       | `'none' \| 'text' \| 'tel' \| 'url' \| 'email' \| 'numeric' \| 'decimal' \| 'search'` | `—`          | Native inputmode.                                               |
-| `ariaLabel?`       | `string`                                                                              | `—`          | Accessible name when no visible label is available.             |
-| `ariaLabelledby?`  | `string`                                                                              | `—`          | Id of the visible label.                                        |
-| `ariaDescribedby?` | `string`                                                                              | `—`          | Id of the hint or error text.                                   |
+| `ariaLabel?`       | `string`                                                                              | `''`         | Accessible name when no visible label is available.             |
+| `ariaLabelledby?`  | `string`                                                                              | `''`         | Id of the visible label.                                        |
+| `ariaDescribedby?` | `string`                                                                              | `''`         | Id of the hint or error text.                                   |
 
 ### Events
 
