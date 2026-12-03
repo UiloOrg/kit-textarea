@@ -335,7 +335,7 @@ defineExpose({ root, textarea, focus, blur, select });
   background: var(--uilo-color-bg-surface);
   color: var(--uilo-color-text-primary);
   font-family: var(--uilo-font-sans);
-  font-size: var(--uilo-font-size-13);
+  font-size: var(--uilo-font-size-input-md);
   line-height: var(--uilo-line-height-body);
   transition:
     border-color var(--uilo-duration-fast) var(--uilo-ease-out),
@@ -344,12 +344,12 @@ defineExpose({ root, textarea, focus, blur, select });
 
 .u-textarea--sm .u-textarea__control {
   padding: var(--uilo-space-2);
-  font-size: var(--uilo-font-size-12);
+  font-size: var(--uilo-font-size-input-sm);
 }
 
 .u-textarea--lg .u-textarea__control {
   padding: var(--uilo-space-3) var(--uilo-space-4);
-  font-size: var(--uilo-font-size-14);
+  font-size: var(--uilo-font-size-input-lg);
 }
 
 .u-textarea__control:hover:not(:disabled) {
