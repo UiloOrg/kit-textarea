@@ -164,6 +164,7 @@ const text = ref('自动高度会随内容增长，达到最大行数后出现�
 
 ```vue
 <script setup lang="ts">
+import { ULabel } from '@uilo/kit-label';
 import { ref } from 'vue';
 
 import { UTextarea } from '@uilo/kit-textarea';
@@ -173,7 +174,7 @@ const feedback = ref('');
 
 <template>
   <div class="demo">
-    <label id="feedback-label" class="demo-label" for="feedback">反馈内容</label>
+    <ULabel id="feedback-label" html-for="feedback" text="反馈内容" />
     <UTextarea
       id="feedback"
       v-model="feedback"
@@ -199,12 +200,6 @@ const feedback = ref('');
   display: grid;
   gap: var(--uilo-space-2);
   max-width: 460px;
-}
-
-.demo-label {
-  color: var(--uilo-color-text-primary);
-  font-size: var(--uilo-font-size-13);
-  font-weight: var(--uilo-font-weight-medium);
 }
 
 .demo-hint {

@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { ULabel } from '@uilo/kit-label';
 import { ref } from 'vue';
 
 import { UTextarea } from '@uilo/kit-textarea';
@@ -8,7 +9,7 @@ const feedback = ref('');
 
 <template>
   <div class="demo">
-    <label id="feedback-label" class="demo-label" for="feedback">Feedback</label>
+    <ULabel id="feedback-label" html-for="feedback" text="Feedback" />
     <UTextarea
       id="feedback"
       v-model="feedback"
@@ -36,12 +37,6 @@ const feedback = ref('');
   display: grid;
   gap: var(--uilo-space-2);
   max-width: 460px;
-}
-
-.demo-label {
-  color: var(--uilo-color-text-primary);
-  font-size: var(--uilo-font-size-13);
-  font-weight: var(--uilo-font-weight-medium);
 }
 
 .demo-hint {
