@@ -34,7 +34,7 @@ const feedback = ref('');
 .demo {
   display: grid;
   gap: var(--uilo-space-2);
-  max-width: 460px;
+  max-width: calc(460 * var(--uilo-unit));
 }
 
 .demo-hint {

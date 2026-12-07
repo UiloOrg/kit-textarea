@@ -30,7 +30,7 @@ const notes = ref('首个版本，支持 Windows 与 macOS。');
 .demo {
   display: grid;
   gap: var(--uilo-space-3);
-  max-width: 420px;
+  max-width: var(--uilo-size-420);
 }
 
 .demo-item {

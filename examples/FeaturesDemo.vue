@@ -34,7 +34,7 @@ const large = ref('大尺寸');
 .textarea-features {
   display: grid;
   gap: var(--uilo-space-4);
-  max-width: 460px;
+  max-width: calc(460 * var(--uilo-unit));
 }
 
 .demo-item {

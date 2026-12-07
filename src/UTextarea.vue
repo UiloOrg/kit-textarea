@@ -330,7 +330,7 @@ defineExpose({ root, textarea, focus, blur, select });
   width: 100%;
   min-height: calc(var(--uilo-control-height-md) * 2);
   padding: var(--uilo-space-2) var(--uilo-space-3);
-  border: 1px solid var(--uilo-color-border-input);
+  border: var(--uilo-border-width-hairline) solid var(--uilo-color-border-input);
   border-radius: var(--uilo-radius-md);
   background: var(--uilo-color-bg-surface);
   color: var(--uilo-color-text-primary);
@@ -359,7 +359,7 @@ defineExpose({ root, textarea, focus, blur, select });
 .u-textarea__control:focus {
   border-color: var(--uilo-color-action-primary);
   outline: var(--uilo-focus-ring-width) solid var(--uilo-color-focus-ring);
-  outline-offset: 1px;
+  outline-offset: var(--uilo-pixel-offset);
 }
 
 .u-textarea.is-invalid .u-textarea__control {
