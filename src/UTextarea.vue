@@ -356,7 +356,7 @@ defineExpose({ root, textarea, focus, blur, select });
   border-color: var(--uilo-color-border-strong);
 }
 
-.u-textarea__control:focus {
+.u-textarea__control:focus-visible {
   border-color: var(--uilo-color-action-primary);
   outline: var(--uilo-focus-ring-width) solid var(--uilo-color-focus-ring);
   outline-offset: var(--uilo-pixel-offset);
