@@ -352,14 +352,14 @@ defineExpose({ root, textarea, focus, blur, select });
   font-size: var(--uilo-font-size-input-lg);
 }
 
-.u-textarea__control:hover:not(:disabled) {
-  border-color: var(--uilo-color-border-strong);
+@media (hover: hover) and (pointer: fine) {
+  .u-textarea__control:hover:not(:disabled) {
+    border-color: var(--uilo-color-border-strong);
+  }
 }
 
 .u-textarea__control:focus-visible {
-  border-color: var(--uilo-color-action-primary);
-  outline: var(--uilo-focus-ring-width) solid var(--uilo-color-focus-ring);
-  outline-offset: var(--uilo-pixel-offset);
+  border-color: var(--uilo-color-border-strong);
 }
 
 .u-textarea.is-invalid .u-textarea__control {

@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/uilo-kit-lockup-dark.svg" />
+    <img src="./assets/uilo-kit-lockup.svg" alt="Uilo Kit" width="168" />
+  </picture>
+</p>
+
 # UTextarea 多行输入
 
 [English](https://github.com/UiloOrg/kit-textarea/blob/main/README.md) | 简体中文
@@ -60,7 +67,7 @@ const notes = ref('首个版本，支持 Windows 与 macOS。');
 .demo {
   display: grid;
   gap: var(--uilo-space-3);
-  max-width: 420px;
+  max-width: var(--uilo-size-420);
 }
 
 .demo-item {
@@ -119,7 +126,7 @@ const large = ref('大尺寸');
 .textarea-features {
   display: grid;
   gap: var(--uilo-space-4);
-  max-width: 460px;
+  max-width: calc(460 * var(--uilo-unit));
 }
 
 .demo-item {
@@ -199,7 +206,7 @@ const feedback = ref('');
 .demo {
   display: grid;
   gap: var(--uilo-space-2);
-  max-width: 460px;
+  max-width: calc(460 * var(--uilo-unit));
 }
 
 .demo-hint {
