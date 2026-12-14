@@ -13,10 +13,10 @@ English | [简体中文](https://github.com/UiloOrg/kit-textarea/blob/main/READM
 
 Multi-line text input with autosize, character count, sizes, native attributes and accessibility associations.
 
-- Category：Form
-- Since：0.1.0
-- Repository：[UiloOrg/kit-textarea](https://github.com/UiloOrg/kit-textarea)
-- Documentation：[uilo.dev/components/textarea](https://uilo.dev/components/textarea)
+- Category: Form
+- Since: 0.1.0
+- Repository: [UiloOrg/kit-textarea](https://github.com/UiloOrg/kit-textarea)
+- Documentation: [uiloorg.github.io/kit/components/textarea](https://uiloorg.github.io/kit/components/textarea)
 
 ## Install
 

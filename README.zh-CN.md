@@ -16,7 +16,7 @@
 - 分类：表单
 - 起始版本：0.1.0
 - 仓库：[UiloOrg/kit-textarea](https://github.com/UiloOrg/kit-textarea)
-- 文档：[uilo.dev/zh-CN/components/textarea](https://uilo.dev/zh-CN/components/textarea)
+- 文档：[uiloorg.github.io/kit/zh-CN/components/textarea](https://uiloorg.github.io/kit/zh-CN/components/textarea)
 
 ## 安装
 
