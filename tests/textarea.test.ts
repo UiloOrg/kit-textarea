@@ -1,7 +1,7 @@
 import { mount } from '@vue/test-utils';
 import { describe, expect, it, vi } from 'vitest';
 
-import UTextarea from '../src/UTextarea.vue';
+import { UTextarea } from '../src';
 
 describe('UTextarea', () => {
   it('双向绑定并显示字数', async () => {
