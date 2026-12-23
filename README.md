@@ -9,8 +9,6 @@
 
 English | [简体中文](https://github.com/UiloOrg/kit-textarea/blob/main/README.zh-CN.md)
 
-> Auto-generated. Edit TSDoc in the component `<script>` block, copy in `src/i18n/*.json`, or `uilo` in `package.json`, then run `pnpm docs:gen`.
-
 Multi-line text input with autosize, character count, sizes, native attributes and accessibility associations.
 
 - Category: Form

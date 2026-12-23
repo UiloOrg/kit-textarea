@@ -9,8 +9,6 @@
 
 [English](https://github.com/UiloOrg/kit-textarea/blob/main/README.md) | 简体中文
 
-> 自动生成，请修改组件 `<script>` 块的 TSDoc、`src/i18n/*.json` 文案或 `package.json` 的 `uilo` 后运行 `pnpm docs:gen`。
-
 多行文本输入，支持自动高度、字数统计、尺寸、原生属性与可访问性关联。
 
 - 分类：表单
