@@ -12,7 +12,6 @@
 多行文本输入，支持自动高度、字数统计、尺寸、原生属性与可访问性关联。
 
 - 分类：表单
-- 起始版本：0.1.0
 - 仓库：[UiloOrg/kit-textarea](https://github.com/UiloOrg/kit-textarea)
 - 文档：[uiloorg.github.io/kit/zh-CN/components/textarea](https://uiloorg.github.io/kit/zh-CN/components/textarea)
 
