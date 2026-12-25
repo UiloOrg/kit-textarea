@@ -1,7 +1,7 @@
 {
   "name": "@uilo/kit-textarea",
   "version": "1.0.0",
-  "description": "Uilo base-vue UTextarea 组件",
+  "description": "UTextarea component for Uilo base-vue",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
